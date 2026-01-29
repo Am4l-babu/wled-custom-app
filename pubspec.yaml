@@ -1,0 +1,49 @@
+name: wled_distributed_control
+description: A Flutter app for controlling distributed WLED LED systems
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # HTTP & Networking
+  http: ^1.1.0
+  web_socket_channel: ^2.4.0
+  
+  # mDNS Device Discovery
+  multicast_dns: ^0.3.2+4
+  network_info_plus: ^5.0.0
+  
+  # UI Components
+  cupertino_icons: ^1.0.6
+  flutter_colorpicker: ^1.0.3
+  syncfusion_flutter_sliders: ^24.1.41
+  
+  # Storage
+  shared_preferences: ^2.2.2
+  
+  # Canvas/Graphics for LED visualization
+  flutter_custom_paint: ^1.0.0
+  
+  # Utils
+  equatable: ^2.0.5
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/icons/
+    - assets/images/
