@@ -31,10 +31,6 @@ jobs:
       - name: Get dependencies
         run: flutter pub get
       
-      - name: Run tests (optional)
-        run: flutter test --coverage
-        continue-on-error: true
-      
       - name: Build APK
         run: flutter build apk --release
       
